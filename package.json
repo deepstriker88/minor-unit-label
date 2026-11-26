@@ -1,0 +1,42 @@
+{
+  "name": "minor-unit-label",
+  "version": "0.1.0",
+  "description": "Turn integer minor units into exact localized currency labels.",
+  "license": "MIT",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "src/index.js",
+    "src/index.d.ts",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "minor-units",
+    "currency",
+    "formatting",
+    "intl"
+  ],
+  "types": "./src/index.d.ts",
+  "funding": {
+    "type": "individual",
+    "url": "https://buymeacoffee.com/eztoolgo"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepstriker88/minor-unit-label.git"
+  },
+  "bugs": {
+    "url": "https://github.com/deepstriker88/minor-unit-label/issues"
+  },
+  "homepage": "https://github.com/deepstriker88/minor-unit-label#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}
